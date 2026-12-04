@@ -5,8 +5,8 @@
 
 [shabbat]
 #"<b>Erev Shabbat Tefilot</b> + Learning" = "sh|getShkiya|-00:15ex"
-"<b>Erev Shabbat Tefilot</b><div class=\"fs-sm\">Minha, Learning, Kabbalat Shabbat & Arvit</div>" = "4:14 PM"
-"fullWidthDescription|<b>Shacharit</b> (+ Kiddush & Learning)|<div class=\"centerLeftgrid\"><div><div data-zfReplace=\"makamot\">Makam </div><div data-zfReplace=\"Haftara\">Haftara: </div></div></div>" = "8:15 AM"
+"<b>Erev Shabbat Tefilot</b><div class=\"fs-sm\">Minha, Learning, Kabbalat Shabbat & Arvit</div>" = "4:12 PM"
+"fullWidthDescription|<b>Shacharit</b> (+ Kiddush & Learning)|<div class=\"centerLeftgrid\"><div><div data-zfReplace=\"makamot\">Makam </div><div data-zfReplace=\"Haftara\">Haftara: </div></div></div>" = "8:20 AM"
 #"<b>Mincha</b>" = "sh|getShkiya|-00:45rc05"
 "<b>Mincha</b>" = "3:40 PM"
 "<b>Arvit</b>" = "5:10 PM"
