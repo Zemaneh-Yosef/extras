@@ -1,9 +1,9 @@
 [shabbatSchCard]
 "<b>Shir Ha'Shirim</b>" = "eSh|getShkiya|-00:35rc05"
 "<b>Hachnasat Shabbat</b><div class='fs-sm'>Minha, Kabbalat Shabbat & Arvit</span>" = "eSh|getShkiya|-00:20rc05"
-"fullWidthDescription|<b>Shacharit</b> (Korbanot)|Hazzan Yair Kala - Kiddush Sponsorship available" = "8:15 AM"
+"fullWidthDescription|<b>Shacharit</b> (Korbanot)|Hazzan Yaron Hanoka - Kiddush Sponsorship available" = "8:15 AM"
 "<b>Daf Yomi Shiur</b>" = "sh|getShkiya|-01:55rc05"
-"fullWidthDescription|<b>Mincha</b>, <span class='fs-sm'>followed by Seudat Shelishit</span>|" = "sh|getShkiya|-00:55rc05"
+"fullWidthDescription|<b>Mincha</b>, <span class='fs-sm'>followed by Seudat Shelishit</span>|Guest Speaker: Mitch Adler" = "sh|getShkiya|-00:55rc05"
 "<b>Arvit</b>" = "sh|getTzetMelakha|-00:05ex"
 
 [dailWeekdayCard]
